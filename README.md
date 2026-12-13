@@ -27,11 +27,14 @@ src/
   Organizer.gs      The engine: weekly run, batching, retries, continuation.
   Discover.gs       listMyLabels() and suggestRules() for filling in Config.gs.
   appsscript.json   Manifest (V8 runtime, Gmail and trigger scopes).
+single-file/
+  Code.gs           All three src/ files merged into one, for a single copy and paste.
 examples/
   rule-recipes.md       Copy-paste rules for shopping, travel, money, dev mail, newsletters.
   Config.minimal.gs     One rule, one catch-all, dry run on. A gentle start.
 scripts/
-  deploy.sh         Push src/ with clasp, if you'd rather work from your terminal.
+  deploy.sh             Push src/ with clasp, if you'd rather work from your terminal.
+  build-single-file.sh  Rebuild single-file/Code.gs after changing anything in src/.
 tests/
   mock-gmail.js     Runs the engine against a fake Gmail. No Google account needed.
 docs/images/        Diagrams used in this README.
@@ -40,6 +43,8 @@ docs/images/        Diagrams used in this README.
 ## Quick start (copy and paste, about 10 minutes)
 
 You need a computer and the Gmail account you want organized. Nothing to install.
+
+**Two ways to paste it in.** The three-file version below keeps your rules in their own file, so you can update the engine later without touching them. If you'd rather paste once and be done, use [`single-file/Code.gs`](single-file/Code.gs) instead: replace everything in the new project's `Code.gs` with it, save, and skip to step 5. It's the same code, with your rules at the top under PART 1. Apps Script treats every file in a project as one shared script, so both versions behave identically.
 
 1. Go to [script.google.com](https://script.google.com), sign in with that Gmail account, and click **New project**. Name it something like *Gmail Organizer*.
 2. The project starts with one file, `Code.gs`. Rename it to `Config` and paste in [`src/Config.gs`](src/Config.gs).
