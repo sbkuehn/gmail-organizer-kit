@@ -8,7 +8,7 @@ You describe your rules in one file (a Gmail search plus a label), preview what 
 
 Companion code for the Cloudy Musings post *Teaching Gmail to File Itself Every Sunday*.
 
-![How a weekly run works](docs/images/weekly-run-flow.png)
+![How a weekly run works](images/weekly-run-flow.png)
 
 ## What it does (and doesn't do)
 
@@ -37,7 +37,7 @@ scripts/
   build-single-file.sh  Rebuild single-file/Code.gs after changing anything in src/.
 tests/
   mock-gmail.js     Runs the engine against a fake Gmail. No Google account needed.
-docs/images/        Diagrams used in this README.
+images/             Diagrams used in this README.
 ```
 
 ## Quick start (copy and paste, about 10 minutes)
@@ -58,7 +58,7 @@ That's the whole setup. You don't need to click Deploy, and you don't need to bu
 
 ## Filling in Config.gs with your labels
 
-![Filling in Config.gs with your labels](docs/images/populate-your-rules.png)
+![Filling in Config.gs with your labels](images/populate-your-rules.png)
 
 Every rule is three fields:
 
