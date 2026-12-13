@@ -1,4 +1,4 @@
-# gmail-organizer-kit
+# Gmail Organizer Kit
 
 **Shannon Eldridge-Kuehn · December 7, 2026**
 
