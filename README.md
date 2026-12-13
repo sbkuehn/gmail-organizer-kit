@@ -6,7 +6,7 @@ A Google Apps Script that files your Gmail inbox into labels and archives the cl
 
 You describe your rules in one file (a Gmail search plus a label), preview what they'd move, and turn on a weekly schedule. The first run chews through your backlog, however big it is, and every Sunday after that it handles whatever piled up during the week.
 
-Companion code for the Cloudy Musings post *Teaching Gmail to File Itself Every Sunday*.
+Companion code for the Cloudy Musings post [*Teaching Gmail to File Itself Every Sunday*](https://www.shankuehn.io/post/teaching-gmail-to-file-itself-every-sunday).
 
 ![How a weekly run works](images/weekly-run-flow.png)
 
